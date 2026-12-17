@@ -95,7 +95,7 @@ button[disabled]{opacity:.6}
 <div class="foot">Dounia Academy · أكاديمية دنيا</div>
 </div>
 <script>
-var ENDPOINT="__ENDPOINT__"; // Apps Script /exec URL, set at publish
+var ENDPOINT="https://script.google.com/macros/s/AKfycbyFqqyx5N7_rTGbusvjjmBkDbQgzQ5N0bD5iSKev4dsscGFX-BBf2l-kdDVC4UXVC8p/exec"; // Apps Script /exec URL, set at publish
 var WHATSAPP="__WHATSAPP__"; // digits only, set at publish
 function v(id){var el=document.getElementById(id);return el?el.value.trim():''}
 function radio(n){var x=document.querySelector('input[name="'+n+'"]:checked');return x?x.value:''}
@@ -104,7 +104,7 @@ function baseOk(d){return {name:d.name.length>=2,phone:/^[+\d][\d\s-]{7,24}$/.te
 function check(ok){var first=null;document.querySelectorAll('.f').forEach(function(el){var k=el.getAttribute('data-k');var bad=ok[k]===false;el.classList.toggle('bad',bad);if(bad&&!first)first=el});
  if(first){first.scrollIntoView({behavior:'smooth',block:'center'});return false}return true}
 function send(d,btn,label,done){btn.disabled=true;btn.textContent='جاري الإرسال...';
- if(ENDPOINT.indexOf('http')!==0){return}
+ if(ENDPOINT.indexOf('http')!==0){done();return}
  fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)})
  .then(done).catch(function(){btn.disabled=false;btn.textContent=label;alert('تعذر الإرسال، يرجى المحاولة مرة أخرى')})}
 if(/^\d{8,15}$/.test(WHATSAPP)){document.querySelectorAll('.wa').forEach(function(w){w.style.display='block';w.querySelector('a').href='https://wa.me/'+WHATSAPP})}
@@ -118,4 +118,4 @@ document.getElementById('f').addEventListener('submit',function(ev){ev.preventDe
  send(d,b,"أريد مكاناً في الدفعة الأولى",function(){document.getElementById('f').style.display='none';var t=document.getElementById('thanks');t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'})});
 });
 </script>
-<script>if(ENDPOINT.indexOf('http')!==0){var b=document.getElementById('send');if(b){b.disabled=true;b.textContent='التسجيل يفتح قريباً';b.style.opacity='.6'}}</script></body></html>
+</body></html>
