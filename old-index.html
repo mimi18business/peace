@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسار اليسر | أكاديمية دنيا</title>
+<meta name="claude:search" content="Arabic landing page for the yusr program by Coach Dounia, with program details, schedule, FAQ and a registration form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--main:#7a1f4f;--dark:#4f0f30;--soft:#fbeef3;--soft2:#f3d6e2;--gold:#c9a24a;--bg:#fdf7f9;--ink:#2b1a24;--muted:#7b6670;--ht:#fff;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Vazirmatn,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75}
+.wrap{max-width:680px;margin:0 auto;padding:16px 16px 40px}
+.hero{background:linear-gradient(140deg,var(--main),var(--dark));color:var(--ht);border-radius:26px;padding:30px 22px 26px;text-align:center;box-shadow:0 12px 34px rgba(0,0,0,.18);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -80px -120px auto;width:260px;height:260px;border-radius:50%;background:rgba(255,255,255,.06)}
+.brand{font-size:13px;opacity:.85}
+.hero h1{margin:8px 0 6px;font-size:34px;font-weight:800;line-height:1.3;color:var(--gold)}
+.hero p{margin:0 auto;max-width:520px;font-size:16px;opacity:.95}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0 4px}
+.pill{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 13px;font-size:13px}
+.btn{display:inline-block;border:0;border-radius:14px;padding:14px 22px;font:inherit;font-size:16.5px;font-weight:800;color:var(--dark);background:var(--gold);text-decoration:none;cursor:pointer;margin-top:14px;box-shadow:0 6px 18px rgba(0,0,0,.15)}
+.card{background:#fff;border-radius:22px;padding:20px 18px;margin-top:16px;box-shadow:0 6px 24px rgba(0,0,0,.05)}
+h2{margin:0 0 12px;color:var(--main);font-size:21px;line-height:1.5}
+.list{list-style:none;margin:0;padding:0}
+.list li{position:relative;padding:8px 30px 8px 0;border-bottom:1px dashed var(--soft2);font-size:15px}
+.list li:last-child{border:0}
+.list li:before{content:"";position:absolute;right:4px;top:17px;width:12px;height:12px;border-radius:4px;background:var(--gold);transform:rotate(45deg)}
+.no li:before{background:#c9ccd3}
+.ax{border:1.5px solid var(--soft2);border-radius:18px;padding:14px 15px;margin-bottom:10px;background:var(--soft)}
+.ax .k{display:inline-block;background:var(--main);color:#fff;border-radius:999px;padding:2px 11px;font-size:12.5px;font-weight:700}
+.ax h3{margin:6px 0 4px;font-size:17px;color:var(--ink)}
+.ax p{margin:0;font-size:14.5px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:520px){.grid2{grid-template-columns:1fr}}
+.sch{display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--soft2);font-size:15px}
+.sch:last-child{border:0}.sch b{min-width:118px;color:var(--main)}
+.price{margin-top:12px;background:var(--soft);border-radius:14px;padding:10px 14px;font-weight:800;color:var(--main);text-align:center}
+.coach{display:flex;gap:16px;align-items:flex-start}
+.coach img{width:128px;height:154px;object-fit:cover;border-radius:18px;border:3px solid var(--gold);flex:none}
+@media(max-width:480px){.coach{flex-direction:column;align-items:center;text-align:center}.badges{justify-content:center}}
+.badges{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px}
+.badge{background:#fbeef3;color:#7a1f4f;border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:700}
+.coach p{margin:6px 0;font-size:14.5px}
+details{border-bottom:1px dashed var(--soft2);padding:10px 0}details:last-child{border:0}
+summary{cursor:pointer;font-weight:700;font-size:15.5px;list-style:none}summary::-webkit-details-marker{display:none}
+summary:before{content:"+";display:inline-block;width:22px;color:var(--gold);font-weight:800}
+details[open] summary:before{content:"−"}
+details p{margin:6px 22px 0 0;color:var(--muted);font-size:14.5px}
+form .sec{font-weight:800;color:var(--main);font-size:16px;margin:4px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--soft2)}
+.f{margin-bottom:15px}
+label.q{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+input[type=text],input[type=tel],input[type=email],textarea{width:100%;border:1.5px solid var(--soft2);border-radius:12px;padding:12px 14px;font:inherit;font-size:15px;background:#fff;outline:none}
+input:focus,textarea:focus{border-color:var(--main)}
+textarea{min-height:84px;resize:vertical}
+.opts{display:flex;flex-wrap:wrap;gap:7px}.opts label{cursor:pointer}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts span{display:inline-block;border:1.5px solid var(--soft2);border-radius:999px;padding:7px 13px;font-size:13.5px;background:#fff}
+.opts input:checked+span{background:var(--main);border-color:var(--main);color:#fff}
+.err{display:none;color:#b3261e;font-size:13px;margin-top:4px}
+.f.bad .err{display:block}.f.bad input,.f.bad textarea{border-color:#b3261e}
+button[type=submit]{width:100%;border:0;border-radius:14px;padding:15px;font:inherit;font-size:17px;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--main),var(--dark));cursor:pointer;margin-top:6px}
+button[disabled]{opacity:.6}
+.small{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px}
+.thanks{display:none;text-align:center}
+.thanks h2{margin-bottom:8px}
+.wa{display:none;margin-top:12px;text-align:center}
+.wa a{color:var(--main);font-weight:800}
+.foot{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}
+.meter{height:12px;background:var(--soft2);border-radius:99px;overflow:hidden;margin:8px 0}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--main))}
+.res-row{display:flex;justify-content:space-between;font-size:14px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero"><div class="brand">أكاديمية دنيا · الكوتش دنيا</div><h1>مسار اليُسر</h1><p>رحلة من الداخل لاكتشاف ما يعطّلكِ، لتبني علاقة صحية مبنية على الوعي والحب والقيم</p><div class="pills"><span class="pill">3 محاضرات تأسيسية</span><span class="pill">10 أيام متابعة شخصية</span><span class="pill">أونلاين</span></div><a class="btn" href="#register">أريد الانضمام للبرنامج</a><div style="margin-top:12px;font-size:14px"><a href="taqyim.html" style="color:var(--ht)">أو ابدئي بتقييم أولي مجاني (دقيقتان)</a></div></div>
+<div class="card"><h2>هل تكررين نفس الأنماط في العلاقات؟</h2><ul class="list"><li>تقبلين بالقليل خوفاً من الوحدة أو الرفض</li><li>تجدين صعوبة في قول «لا» ووضع حدود واضحة</li><li>تنجذبين لنفس النوع من الأشخاص وتنتهي القصة بنفس الطريقة</li><li>لا تعرفين بوضوح ما تريدينه وما لا تقبلينه في الشريك</li></ul></div>
+<div class="card"><h2>ماذا يحتوي المسار؟</h2><div class="ax"><span class="k">المحاضرة 1</span><h3>حب الذات والاستحقاق</h3><p>من أين تأتي «لا أستحق»، وجذور الخوف والتعلق والقبول بالقليل. تمرين: رسالة لنفسي، وقائمة ما أقبله وما لا أقبله.</p></div><div class="ax"><span class="k">المحاضرة 2</span><h3>قيمكِ ومعاييركِ، والأنوثة والجاذبية</h3><p>قيمكِ وخطوطكِ الحمراء، والفرق بين غير القابل للتفاوض والمفضّل، والأنوثة كثقة وهدوء وحضور. تمرين: جدول القيم.</p></div><div class="ax"><span class="k">المحاضرة 3</span><h3>اختيار شريك واعٍ</h3><p>علامات العلاقة الصحية والمؤشرات الحمراء المبكرة، والتواصل الواضح والأسئلة المهمة. تمرين: خطة تطبيقية.</p></div><div class="ax"><span class="k">10 أيام</span><h3>متابعة شخصية</h3><p>مهمة يومية من 10 إلى 15 دقيقة تطبقينها، وتصلكِ متابعة شخصية على تطبيقكِ. يوم للقيم، يوم للتأمل، يوم للحدود، وآخر يوم لمراجعة تقدمكِ وخطة الاستمرار.</p></div></div>
+<div class="card"><h2>كيف يسير البرنامج</h2><div class="sch"><b>الدورة المسجلة</b><span>تُفتح لكِ من أول يوم وتتابعينها في وقتكِ</span></div><div class="sch"><b>المحاضرات</b><span>3 محاضرات مباشرة أونلاين، في مواعيدها المبرمجة مع كل دفعة</span></div><div class="sch"><b>المتابعة الشخصية</b><span>10 أيام بعد المحاضرات</span></div><div class="sch"><b>المقاعد</b><span>محدودة</span></div><div class="price">قيمة البرنامج: 12000 دج</div></div>
+<div class="card"><div class="coach"><img src="coach.jpg" alt="الكوتش دنيا"><div><h2>الكوتش دنيا</h2>
+<div class="badges"><span class="badge">لايف كوتش</span><span class="badge">الوعي وإدارة الأعمال</span><span class="badge">أول أكاديمية للنساء فقط في الجزائر</span></div>
+<p>أرافقكِ في رحلتك نحو الوعي الذاتي والتشافي والتحرر الداخلي، لتستعيدي توازنك وتفهمي ذاتك وتبني حياة منسجمة وواضحة، فالوعي هو البوصلة الحقيقية لحياة ومشاريع ناجحة ومستقرة.</p><p>على مدار سنوات من العمل طوّرتُ منهجاً يجمع بين العلم والخبرة والتجربة، ويصل المعرفة بالتطبيق العملي عبر تفاعل عميق وممارسة واعية، في مساحة آمنة تحتضن المرأة في نموّها الشخصي والمهني.</p></div></div></div>
+<div class="card"><h2>أسئلة شائعة</h2><details><summary>هل المحاضرات مباشرة؟</summary><p>نعم، أونلاين في مواعيدها المبرمجة مع كل دفعة، ومع كل محاضرة تمرين تطبيقين عليه. والدورة المسجلة تُفتح لكِ من أول يوم.</p></details><details><summary>ماذا لو فاتتني محاضرة؟</summary><p>تصلكِ خلاصة المحاضرة وتمرينها، وتكملين معنا في المتابعة.</p></details><details><summary>كم أحتاج من الوقت يومياً في المتابعة؟</summary><p>من 10 إلى 15 دقيقة لمهمة اليوم، ثم ترسلين تطبيقكِ وتصلكِ متابعة شخصية.</p></details><details><summary>هل البرنامج للعازبات فقط؟</summary><p>لا، هو لكل امرأة تريد أن تفهم نفسها وتبني علاقة صحية، مهما كانت حالتها.</p></details><details><summary>هل هذا علاج نفسي؟</summary><p>لا، هو برنامج كوتشينغ وتوعية، ولا يعوّض المتابعة النفسية عند الحاجة.</p></details></div>
+<div class="card" id="register"><h2>احجزي مكانكِ</h2><form id="f" novalidate>
+<div class="f" data-k="name"><label class="q" for="name">الاسم الكامل</label><input type="text" id="name" name="name" autocomplete="name" required><div class="err">يرجى كتابة اسمك الكامل</div></div>
+<div class="f" data-k="phone"><label class="q" for="phone">رقم الهاتف / واتساب</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" dir="ltr" required><div class="err">يرجى كتابة رقم هاتف صحيح</div></div>
+<div class="f" data-k="email"><label class="q" for="email">البريد الإلكتروني</label><input type="email" id="email" name="email" autocomplete="email" dir="ltr" required><div class="err">يرجى كتابة بريد إلكتروني صحيح</div></div>
+<div class="f" data-k="wilaya"><label class="q" for="wilaya">الولاية</label><input type="text" id="wilaya" name="wilaya" autocomplete="address-level1" required><div class="err">يرجى كتابة الولاية</div></div>
+<div class="f" data-k="address"><label class="q" for="address">العنوان</label><input type="text" id="address" name="address" autocomplete="street-address" required><div class="err">يرجى كتابة العنوان كاملاً</div></div>
+<div class="f" data-k="want"><label class="q" for="want">ما أكثر ما تريدين تغييره في علاقاتك؟</label><textarea id="want" name="want" required></textarea><div class="err">يرجى كتابة جوابك ولو في سطر</div></div>
+<button type="submit" id="send">أريد الانضمام للبرنامج</button><div class="small">معلوماتك سرية ولا يطلع عليها غيرنا.</div></form>
+<div class="thanks" id="thanks"><h2>شكراً لك</h2><p>وصلنا طلبكِ. ستتواصل معكِ مسؤولة البرنامج على واتساب بتفاصيل الانضمام، وتُفتح لكِ الدورة المسجلة، وتصلكِ مواعيد المحاضرات المباشرة على واتساب.</p></div>
+<div class="wa">لأي سؤال: <a href="#" target="_blank" rel="noopener">تواصلي معنا على واتساب</a></div></div>
+<div class="foot">Dounia Academy · أكاديمية دنيا</div>
+</div>
+<script>
+var ENDPOINT="https://script.google.com/macros/s/AKfycbyFqqyx5N7_rTGbusvjjmBkDbQgzQ5N0bD5iSKev4dsscGFX-BBf2l-kdDVC4UXVC8p/exec"; // Apps Script /exec URL, set at publish
+var WHATSAPP="213793163561"; // digits only, set at publish
+function v(id){var el=document.getElementById(id);return el?el.value.trim():''}
+function radio(n){var x=document.querySelector('input[name="'+n+'"]:checked');return x?x.value:''}
+function baseOk(d){return {name:d.name.length>=2,phone:/^[+\d][\d\s-]{7,24}$/.test(d.phone)&&d.phone.replace(/\D/g,'').length>=8,
+ email:/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email),wilaya:d.wilaya.length>=2,address:d.address.length>=5}}
+function check(ok){var first=null;document.querySelectorAll('.f').forEach(function(el){var k=el.getAttribute('data-k');var bad=ok[k]===false;el.classList.toggle('bad',bad);if(bad&&!first)first=el});
+ if(first){first.scrollIntoView({behavior:'smooth',block:'center'});return false}return true}
+function send(d,btn,label,done){btn.disabled=true;btn.textContent='جاري الإرسال...';
+ if(ENDPOINT.indexOf('http')!==0){done();return}
+ fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)})
+ .then(done).catch(function(){btn.disabled=false;btn.textContent=label;alert('تعذر الإرسال، يرجى المحاولة مرة أخرى')})}
+if(/^\d{8,15}$/.test(WHATSAPP)){document.querySelectorAll('.wa').forEach(function(w){w.style.display='block';w.querySelector('a').href='https://wa.me/'+WHATSAPP})}
+
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
+ var d={name:v('name'),phone:v('phone'),email:v('email'),wilaya:v('wilaya'),address:v('address'),program:"مسار اليسر",type:'register',source:"yusr-site"};
+ d.want=v('want');
+ var ok=baseOk(d);ok.want=d.want.length>=2;
+ if(!check(ok))return;
+ var b=document.getElementById('send');
+ send(d,b,"أريد الانضمام للبرنامج",function(){document.getElementById('f').style.display='none';var t=document.getElementById('thanks');t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'})});
+});
+</script>
+</body></html>
